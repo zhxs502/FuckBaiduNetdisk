@@ -1,0 +1,150 @@
+﻿[
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt0"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt1"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt2"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt3"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt4"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt5"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt6"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\*\\shellex\\ContextMenuHandlers\\YunShellExt"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\Directory\\shellex\\ContextMenuHandlers\\YunShellExt"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{2433C980-3DAB-43CA-99EB-01D5771054D0}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{2433C980-3DAB-43CA-99EB-01D5771054D0}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{2A6FE247-5DA3-4732-9626-77820518FD77}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{2A6FE247-5DA3-4732-9626-77820518FD77}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{499C8928-90D7-411D-8DBD-E35B92529123}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKCU:\\SOFTWARE\\Classes\\CLSID\\{679F137C-3162-45da-BE3C-2F9C3D093F64}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{6D85624F-305A-491d-8848-C1927AA0D790}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{6D85624F-305A-491d-8848-C1927AA0D790}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{7FAAC51E-19C2-4E2D-B598-A8D32E45BA48}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{7FAAC51E-19C2-4E2D-B598-A8D32E45BA48}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{AA931BEA-7353-4F4C-821F-6DC922AA3C77}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{AA931BEA-7353-4F4C-821F-6DC922AA3C77}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{C568C78A-652C-425B-8E6B-FFA73043302D}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{C568C78A-652C-425B-8E6B-FFA73043302D}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{D8BE1E70-244A-46F0-BC5B-077D5F29EED8}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{D8BE1E70-244A-46F0-BC5B-077D5F29EED8}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{FF895810-293B-464A-93F2-82D11E07EEC8}"
+    },
+    {
+        "Verb":  "DELKEY",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{FF895810-293B-464A-93F2-82D11E07EEC8}"
+    },
+    {
+        "Verb":  "DELVALUE",
+        "Path":  "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run :: BaiduYunDetect"
+    },
+    {
+        "Verb":  "DELVALUE",
+        "Path":  "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run :: BaiduYunGuanjia"
+    },
+    {
+        "Verb":  "SVC-DISABLE",
+        "Path":  "BaiduNetdiskUtility"
+    },
+    {
+        "Verb":  "RENAME",
+        "Path":  "D:\\apps\\BaiduNetdisk\\YunShellExtV164.dll -\u003e D:\\apps\\BaiduNetdisk\\YunShellExtV164.dll.disabled"
+    },
+    {
+        "Verb":  "RENAME",
+        "Path":  "D:\\apps\\BaiduNetdisk\\YunShellExtV1.dll -\u003e D:\\apps\\BaiduNetdisk\\YunShellExtV1.dll.disabled"
+    },
+    {
+        "Verb":  "RENAME",
+        "Path":  "D:\\apps\\BaiduNetdisk\\YunShellExt.dll -\u003e D:\\apps\\BaiduNetdisk\\YunShellExt.dll.disabled"
+    },
+    {
+        "Verb":  "RENAME",
+        "Path":  "D:\\apps\\BaiduNetdisk\\sysres\\YunShellCommand64.dll -\u003e D:\\apps\\BaiduNetdisk\\sysres\\YunShellCommand64.dll.disabled"
+    },
+    {
+        "Verb":  "RENAME",
+        "Path":  "D:\\apps\\BaiduNetdisk\\sysres\\YunShellCommand.dll -\u003e D:\\apps\\BaiduNetdisk\\sysres\\YunShellCommand.dll.disabled"
+    },
+    {
+        "Verb":  "RENAME",
+        "Path":  "D:\\apps\\BaiduNetdisk\\sysres\\YunShellThumnail64.dll -\u003e D:\\apps\\BaiduNetdisk\\sysres\\YunShellThumnail64.dll.disabled"
+    },
+    {
+        "Verb":  "RENAME",
+        "Path":  "D:\\apps\\BaiduNetdisk\\sysres\\YunShellThumnail.dll -\u003e D:\\apps\\BaiduNetdisk\\sysres\\YunShellThumnail.dll.disabled"
+    }
+]

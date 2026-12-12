@@ -1,0 +1,6 @@
+# 本地回滚备份，别提交
+backup/
+
+# 运行日志
+*.log
+remove-run*.log

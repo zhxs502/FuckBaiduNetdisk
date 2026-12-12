@@ -1,0 +1,212 @@
+﻿[
+    {
+        "Kind":  "OverlayIcon",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt0",
+        "Detail":  "      .WorkspaceExt0  [clsid={C568C78A-652C-425B-8E6B-FFA73043302D}]  lead-spaces=6  \u003c-- 抢槽位"
+    },
+    {
+        "Kind":  "OverlayIcon",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt1",
+        "Detail":  "      .WorkspaceExt1  [clsid={2A6FE247-5DA3-4732-9626-77820518FD77}]  lead-spaces=6  \u003c-- 抢槽位"
+    },
+    {
+        "Kind":  "OverlayIcon",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt2",
+        "Detail":  "      .WorkspaceExt2  [clsid={FF895810-293B-464A-93F2-82D11E07EEC8}]  lead-spaces=6  \u003c-- 抢槽位"
+    },
+    {
+        "Kind":  "OverlayIcon",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt3",
+        "Detail":  "      .WorkspaceExt3  [clsid={D8BE1E70-244A-46F0-BC5B-077D5F29EED8}]  lead-spaces=6  \u003c-- 抢槽位"
+    },
+    {
+        "Kind":  "OverlayIcon",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt4",
+        "Detail":  "      .WorkspaceExt4  [clsid={7FAAC51E-19C2-4E2D-B598-A8D32E45BA48}]  lead-spaces=6  \u003c-- 抢槽位"
+    },
+    {
+        "Kind":  "OverlayIcon",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt5",
+        "Detail":  "      .WorkspaceExt5  [clsid={2433C980-3DAB-43CA-99EB-01D5771054D0}]  lead-spaces=6  \u003c-- 抢槽位"
+    },
+    {
+        "Kind":  "OverlayIcon",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\ShellIconOverlayIdentifiers\\      .WorkspaceExt6",
+        "Detail":  "      .WorkspaceExt6  [clsid={AA931BEA-7353-4F4C-821F-6DC922AA3C77}]  lead-spaces=6  \u003c-- 抢槽位"
+    },
+    {
+        "Kind":  "ContextMenu",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\*\\shellex\\ContextMenuHandlers\\YunShellExt",
+        "Detail":  "YunShellExt -\u003e D:\\apps\\BaiduNetdisk\\YunShellExtV164.dll"
+    },
+    {
+        "Kind":  "ContextMenu",
+        "Path":  "HKEY_LOCAL_MACHINE\\SOFTWARE\\Classes\\Directory\\shellex\\ContextMenuHandlers\\YunShellExt",
+        "Detail":  "YunShellExt -\u003e D:\\apps\\BaiduNetdisk\\YunShellExtV164.dll"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{2433C980-3DAB-43CA-99EB-01D5771054D0}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{2433C980-3DAB-43CA-99EB-01D5771054D0}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{2A6FE247-5DA3-4732-9626-77820518FD77}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{2A6FE247-5DA3-4732-9626-77820518FD77}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{499C8928-90D7-411D-8DBD-E35B92529123}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKCU:\\SOFTWARE\\Classes\\CLSID\\{679F137C-3162-45da-BE3C-2F9C3D093F64}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{6D85624F-305A-491d-8848-C1927AA0D790}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{6D85624F-305A-491d-8848-C1927AA0D790}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{7FAAC51E-19C2-4E2D-B598-A8D32E45BA48}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{7FAAC51E-19C2-4E2D-B598-A8D32E45BA48}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{AA931BEA-7353-4F4C-821F-6DC922AA3C77}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{AA931BEA-7353-4F4C-821F-6DC922AA3C77}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{C568C78A-652C-425B-8E6B-FFA73043302D}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{C568C78A-652C-425B-8E6B-FFA73043302D}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{D8BE1E70-244A-46F0-BC5B-077D5F29EED8}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{D8BE1E70-244A-46F0-BC5B-077D5F29EED8}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\CLSID\\{FF895810-293B-464A-93F2-82D11E07EEC8}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "ClsidRef",
+        "Path":  "HKLM:\\SOFTWARE\\Classes\\WOW6432Node\\CLSID\\{FF895810-293B-464A-93F2-82D11E07EEC8}",
+        "Detail":  "CLSID 服务器指向安装目录"
+    },
+    {
+        "Kind":  "Run",
+        "Path":  "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "Detail":  "BaiduYunDetect = \"D:\\apps\\BaiduNetdisk\\YunDetectService.exe\""
+    },
+    {
+        "Kind":  "Run",
+        "Path":  "HKCU:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "Detail":  "BaiduYunGuanjia = \"D:\\apps\\BaiduNetdisk\\BaiduNetdisk.exe\" AutoRun"
+    },
+    {
+        "Kind":  "Service",
+        "Path":  "BaiduNetdiskUtility",
+        "Detail":  "BaiduNetdiskUtility [Stopped/Manual] \"D:\\apps\\BaiduNetdisk\\YunUtilityService.exe\""
+    },
+    {
+        "Kind":  "InjectedModule",
+        "Path":  "pid 1824 explorer",
+        "Detail":  "YunShellExtV164.dll"
+    },
+    {
+        "Kind":  "InstallDir",
+        "Path":  "D:\\apps\\BaiduNetdisk",
+        "Detail":  "files=132"
+    },
+    {
+        "Kind":  "WeakAcl",
+        "Path":  "D:\\apps\\BaiduNetdisk",
+        "Detail":  "可写主体: NT AUTHORITY\\Authenticated Users  \u003c-- 可被替换成任意 DLL"
+    },
+    {
+        "Kind":  "Signed",
+        "Path":  "D:\\apps\\BaiduNetdisk\\YunShellExt.dll",
+        "Detail":  "Valid | \"Beijing Duyou Science and Technology Co."
+    },
+    {
+        "Kind":  "Signed",
+        "Path":  "D:\\apps\\BaiduNetdisk\\YunShellExt64.dll",
+        "Detail":  "Valid | \"Beijing Duyou Science and Technology Co."
+    },
+    {
+        "Kind":  "Signed",
+        "Path":  "D:\\apps\\BaiduNetdisk\\YunShellExtV1.dll",
+        "Detail":  "Valid | \"Beijing Duyou Science and Technology Co."
+    },
+    {
+        "Kind":  "Signed",
+        "Path":  "D:\\apps\\BaiduNetdisk\\YunShellExtV164.dll",
+        "Detail":  "Valid | \"Beijing Duyou Science and Technology Co."
+    },
+    {
+        "Kind":  "Signed",
+        "Path":  "D:\\apps\\BaiduNetdisk\\YunShellExtV164.dll.old",
+        "Detail":  "Valid | \"Beijing Duyou Science and Technology Co."
+    },
+    {
+        "Kind":  "Updater",
+        "Path":  "D:\\apps\\BaiduNetdisk\\AutoUpdate",
+        "Detail":  "删完会被它写回来，注意"
+    },
+    {
+        "Kind":  "Updater",
+        "Path":  "D:\\apps\\BaiduNetdisk\\autoDiagnoseUpdate.exe",
+        "Detail":  "删完会被它写回来，注意"
+    },
+    {
+        "Kind":  "Updater",
+        "Path":  "D:\\apps\\BaiduNetdisk\\kernelUpdate.exe",
+        "Detail":  "删完会被它写回来，注意"
+    },
+    {
+        "Kind":  "Updater",
+        "Path":  "D:\\apps\\BaiduNetdisk\\updateagent.dll",
+        "Detail":  "删完会被它写回来，注意"
+    }
+]
