@@ -85,4 +85,4 @@
 
 ## License
 
-WTFPL。随便用。
+[MITNC-1.0](https://github.com/the-shop/mitnc)。
